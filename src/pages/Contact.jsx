@@ -9,18 +9,18 @@ const Contact = () => {
         <div className="contact-info animate-fade-in">
           <div className="contact-item">
             <h3>Email</h3>
-            <p>hello@premiumsneakerlab.com</p>
+            <p>lenguyenquockhanh57@gmail.com</p>
           </div>
           <div className="contact-item">
             <h3>Phone</h3>
-            <p>+1 (555) 123-4567</p>
+            <p>+84 123-456-789</p>
           </div>
           <div className="contact-item">
             <h3>Address</h3>
             <p>
               123 Fashion Street
               <br />
-              New York, NY 10001
+              Da Nang, VN
             </p>
           </div>
         </div>
